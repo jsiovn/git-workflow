@@ -5,7 +5,7 @@ Reproducible **Git terminal transcripts**: merge vs rebase, squash merge,
 `cherry-pick`, `rebase -i`, `rerere` and a secret left in history. Every transcript is produced by a bash
 script, byte for byte and with the same commit hashes on every run. The repo
 backs the article
-[Git rebase hay merge? Workflow và conventional commits](https://javascript.io.vn/2026/11/16/git-rebase-merge-conventional-commits-workflow/)
+[Git rebase hay merge? Workflow và conventional commits](https://javascript.io.vn/2026/12/13/git-rebase-merge-conventional-commits-workflow/)
 on [javascript.io.vn](https://javascript.io.vn/), so you can rerun the
 commands the post prints instead of taking their output on trust. The scripts
 cover sections 1-2 and 5-7 of the post; the [exhibits](#exhibits) show what
